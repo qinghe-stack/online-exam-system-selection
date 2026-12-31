@@ -1,0 +1,44 @@
+name: 更新平台价格或功能信息
+description: 反馈某开源项目或商业 SaaS 平台的价格、免费版额度、协议或功能变更
+title: "[Update] "
+labels: ["documentation", "data-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢协助维护本清单的准确性。请尽量提供公开可核验的官方链接与核对日期，保持客观中立描述。
+  - type: input
+    id: platform
+    attributes:
+      label: 涉及平台或项目名称
+      placeholder: 例如：考试星 / 优考试 / 百分考 / 学之思
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: 涉及文档路径
+      placeholder: 例如：docs/free-tier-and-cost-guide.md、data/saas-platforms.csv
+    validations:
+      required: false
+  - type: textarea
+    id: change
+    attributes:
+      label: 具体变更内容
+      placeholder: 请说明原描述与最新公开事实之间的差异
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方公开资料参考链接
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: 核对日期
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

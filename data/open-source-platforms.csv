@@ -1,0 +1,5 @@
+project_zh,project_en,repo_url,source_url,license,tech_stack,database_support,mobile_support,key_features,typical_scenarios,key_tradeoffs,verified_date
+学之思,XZS,https://github.com/mindskip/xzs,https://github.com/mindskip/xzs/blob/master/LICENSE,AGPL-3.0,Spring Boot + Vue,MySQL / PostgreSQL,Web / 微信小程序,前后端分离、题库试卷、公式与错题本、社区资料丰富,具备Java研发与运维能力的内网定制团队与院校,AGPL-3.0强传染协议用于商业对外服务需核实授权,2026-12-31
+星期八在线考试系统,XBLMS,https://github.com/xblms/xblms.exam,https://github.com/xblms/xblms.exam/blob/main/LICENSE,AGPL-3.0,.NET 8 + Vue,主流及常见国产信创数据库,Web / 移动端适配,跨平台后端、整合考试/知识竞赛/证书模块、信创数据库友好,偏好.NET技术栈或有信创国产化适配需求的政企单位,AGPL-3.0协议需注意商用闭源合规边界,2026-12-31
+云帆考试系统,yf-boot-exam,https://github.com/yf-team/yf-boot-exam,https://github.com/yf-team/yf-boot-exam/blob/master/LICENSE,MIT,Spring Boot 3 + Vue 3 + TypeScript,MySQL,PC / H5 / 小程序,现代前后端分离架构、组织权限、题库组卷及集群压测参考,有专职IT运维团队且计划自建机房承载集中考核的单位,MIT协议友好但音视频监考与人脸核验需自行集成第三方,2026-12-31
+卷王,SurveyKing,https://github.com/javahuang/SurveyKing,https://github.com/javahuang/SurveyKing/blob/master/LICENSE,MIT,Spring Boot + React,内置H2 / MySQL,Web / 移动端H5,融合问卷调研、在线考试、刷题与公开查分、单镜像Docker部署,需要将表单调研与轻量内部测验统一自建托管的团队,偏轻量表单与常规测验场景，缺少重型严肃考务监考模块,2026-12-31

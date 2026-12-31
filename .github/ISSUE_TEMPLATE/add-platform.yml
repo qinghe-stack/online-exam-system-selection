@@ -1,0 +1,39 @@
+name: 推荐收录新项目或平台
+description: 建议新增开源在线考试项目或商业 SaaS 平台到选型对照表
+title: "[Add] "
+labels: ["enhancement", "new-platform"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先阅读 CONTRIBUTING.md。仅收录有公开文档/官网或活跃开源仓库的方案，不接受推广落地页或联系方式导流。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属分类
+      options:
+        - 开源自建项目
+        - 商业 SaaS 平台
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: 项目或平台名称
+      placeholder: 请填写正式名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 官方主页或 GitHub 仓库地址
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 核心定位、免费/付费边界与适用场景
+      placeholder: 请按客观中立口径简述技术栈/计费模式、主要特点以及适用边界（不超过 150 字）
+    validations:
+      required: true
